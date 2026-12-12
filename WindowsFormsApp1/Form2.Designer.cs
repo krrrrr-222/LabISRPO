@@ -76,7 +76,7 @@
             // lblTotal
             //
             this.lblTotal.AutoSize = true;
-            this.lblTotal.Font = new System.Drawing.Font("Segoe UI", 11F,
+            this.lblTotal.Font = new System.Drawing.Font("Arial", 11F,
                 System.Drawing.FontStyle.Bold);
             this.lblTotal.ForeColor = System.Drawing.Color.FromArgb(0, 90, 160);
             this.lblTotal.Location = new System.Drawing.Point(20, 145);
